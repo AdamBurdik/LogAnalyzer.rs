@@ -1,0 +1,59 @@
+[19:15:01] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.1+12; Eclipse Adoptium) on Linux 6.1.0-23-amd64
+[19:15:01] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.1-62-master@c4d1e2f (2024-11-20T08:15:11Z) for Minecraft 1.21.1
+[19:15:02] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[19:15:02] [Paper Plugin Remapper Thread - 0/INFO]: [ReobfServer] Remapping server internals...
+[19:15:05] [ServerMain/INFO]: [PluginInitializerManager] Initialized 4 plugins
+[19:15:05] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (4):
+ - LuckPerms (5.4.102)
+ - Essentials (2.20.1)
+ - WorldEdit (7.3.0)
+ - AdvancedPortals (0.5.2-DEV)
+[19:15:06] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[19:15:06] [Server thread/INFO]: Loading properties
+[19:15:06] [Server thread/INFO]: Default game type: SURVIVAL
+[19:15:07] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[19:15:07] [Server thread/INFO]: [AdvancedPortals] Loading AdvancedPortals v0.5.2-DEV
+[19:15:08] [Server thread/WARN]: [AdvancedPortals] Plugin 'AdvancedPortals' is using a deprecated API! (Legacy remapper active)
+[19:15:08] [Server thread/INFO]: Preparing level "world"
+[19:15:09] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[19:15:12] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.4.102
+[19:15:12] [Server thread/INFO]: [LuckPerms] Loading configurations...
+[19:15:13] [Server thread/INFO]: [Essentials] Enabling Essentials v2.20.1
+[19:15:13] [Server thread/INFO]: [Essentials] Using integrated Bukkit permissions system.
+[19:15:14] [Server thread/INFO]: Done (12.844s)! For help, type "help"
+[19:15:20] [User Authenticator #1/INFO]: UUID of player Cyber_Steve is 8a2f3b1c-90de-4f51-a234-567890abcdef
+[19:15:21] [Server thread/INFO]: Cyber_Steve joined the game
+[19:15:21] [Server thread/INFO]: Cyber_Steve[/192.168.1.50:54321] logged in with entity id 104 at ([world]12.5, 64.0, -8.5)
+[19:15:25] [Server thread/INFO]: <Cyber_Steve> Hey, does anyone have extra wood?
+[19:15:30] [Server thread/INFO]: Cyber_Steve issued server command: /portal create lobby_warp
+[19:15:30] [Server thread/ERROR]: Command /portal create lobby_warp threw an unhandled exception
+java.lang.NullPointerException: Cannot invoke "com.portals.api.Region.getName()" because "region" is null
+	at com.portals.cmd.CreateCommand.execute(CreateCommand.java:42) ~[AdvancedPortals-0.5.2-DEV.jar:?]
+	at com.portals.cmd.CommandHandler.onCommand(CommandHandler.java:112) ~[AdvancedPortals-0.5.2-DEV.jar:?]
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.1.jar:?]
+	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:155) ~[paper-api-1.21.1.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.dispatchCommand(CraftServer.java:902) ~[paper-1.21.1.jar:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleCommand(ServerGamePacketListenerImpl.java:2341) ~[paper-1.21.1.jar:?]
+[19:15:45] [Server thread/INFO]: Cyber_Steve issued server command: /op Cyber_Steve
+[19:15:45] [Server thread/INFO]: [Server: Made Cyber_Steve a server operator]
+[19:16:02] [Server thread/INFO]: Cyber_Steve issued server command: /world create creative_flat flat
+[19:16:02] [Server thread/INFO]: Preparing start region for dimension minecraft:creative_flat
+[19:16:05] [Server thread/INFO]: Time elapsed: 3104 ms
+[19:16:10] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2450ms or 49 ticks behind
+[19:16:15] [Server thread/INFO]: Cyber_Steve issued server command: /tp Cyber_Steve creative_flat
+[19:16:22] [Server thread/INFO]: Cyber_Steve issued server command: //wand
+[19:16:25] [Server thread/INFO]: Cyber_Steve issued server command: //set stone
+[19:16:30] [Server thread/INFO]: [WorldEdit] Cyber_Steve: Modified 500 blocks in world 'creative_flat'
+[19:18:40] [User Authenticator #2/INFO]: UUID of player Alex_Builder is f47ac10b-58cc-4372-a567-0e02b2c3d479
+[19:18:41] [Server thread/INFO]: Alex_Builder joined the game
+[19:18:45] [Server thread/INFO]: <Alex_Builder> Whoa, who made this flat world?
+[19:18:50] [Server thread/INFO]: <Cyber_Steve> I'm just testing some portals, one sec.
+[19:19:12] [Server thread/INFO]: Cyber_Steve issued server command: /world list
+[19:20:01] [Server thread/INFO]: [Server: Stopping the server]
+[19:20:01] [Server thread/INFO]: Stopping server
+[19:20:01] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.4.102
+[19:20:01] [Server thread/INFO]: [Essentials] Disabling Essentials v2.20.1
+[19:20:02] [Server thread/INFO]: Saving worlds
+[19:20:02] [Server thread/INFO]: [ChunkHolderManager] Saved 820 block chunks in world 'world' in 1.45s
+[19:20:04] [Server thread/INFO]: [ChunkHolderManager] Saved 120 block chunks in world 'creative_flat' in 0.30s
+[19:20:05] [Server thread/INFO]: Closing Server
